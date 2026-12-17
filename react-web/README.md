@@ -1,16 +1,30 @@
-# React + Vite
+# Srijon Inventory System — Web
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+The React website for the inventory system. Setup, API docs and troubleshooting are in the [main README](../README.md).
 
-Currently, two official plugins are available:
+## Run
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Start the API from the project root (`node server.mjs`), then:
 
-## React Compiler
+```sh
+npm install
+npm run dev
+```
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Open http://localhost:5173 and click **Open demo**.
 
-## Expanding the ESLint configuration
+## Scripts
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+| Command | Does |
+| --- | --- |
+| `npm run dev` | Dev server |
+| `npm run build` | Production build into `dist/` |
+| `npm run preview` | Serve the build (API must still be running) |
+| `npm run lint` | ESLint |
+
+## Layout
+
+- `src/pages/` – screens, `src/components/` – shared UI, `src/css/` – styles
+- `src/hooks/useShop.js` – loads data and refreshes after changes
+- `src/services/api.js` – calls the API in `server.mjs`
+- Colors come from `../shared/colors.json`, so keep the repo folders together.

@@ -1,11 +1,8 @@
-import { Boxes } from 'lucide-react'
 import '../css/Brand.css'
 export default function Brand() {
   return (
     <strong className="brand">
-      <i>
-        <Boxes size={24} />
-      </i>
+      <img src="/favicon.svg?v=s" alt="" width="44" height="44" />
       <span>Srijon Inventory System</span>
     </strong>
   )

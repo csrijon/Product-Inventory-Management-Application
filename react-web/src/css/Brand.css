@@ -11,20 +11,8 @@
   text-wrap: balance;
 }
 
-.brand i {
-  display: grid;
-  place-items: center;
+.brand img {
   flex: none;
-  background: var(--primary);
-  color: var(--onPrimary);
-  border-radius: 10px;
-  width: 44px;
-  height: 44px;
-}
-
-.brand svg {
-  width: 25px;
-  height: 25px;
 }
 
 aside .brand {
@@ -33,7 +21,7 @@ aside .brand {
   font-size: 16px;
 }
 
-aside .brand i {
+aside .brand img {
   display: none;
 }
 

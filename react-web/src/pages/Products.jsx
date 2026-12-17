@@ -92,7 +92,7 @@ export default function Products() {
                     {item.quantity === 0
                       ? 'Out of stock'
                       : item.quantity +
-                        (item.quantity <= 5 ? ' · Low' : ' units')}
+                      (item.quantity <= 5 ? ' · Low' : ' units')}
                   </td>
                   <td>{item.status === 'ACTIVE' ? 'Active' : 'Inactive'}</td>
                   <td>

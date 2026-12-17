@@ -2,7 +2,7 @@ import palette from '../../../shared/colors.json';
 import { fonts } from '../theme';
 import { useState } from 'react';
 import { ScrollView, View, Text, StyleSheet } from 'react-native';
-import Boxes from 'lucide-react-native/icons/boxes';
+import Logo from '../components/Logo';
 import { Field, Button, Label, Title } from '../components/ui';
 export default function Login({ enter }) {
   const [email, setEmail] = useState('');
@@ -16,9 +16,7 @@ export default function Login({ enter }) {
   return (
     <ScrollView keyboardShouldPersistTaps="handled">
       <View style={s.hero}>
-        <View style={s.logo}>
-          <Boxes color={palette.onPrimary} size={28} />
-        </View>
+        <Logo size={44} />
         <Text style={s.brand}>Srijon Inventory System</Text>
       </View>
       <View style={s.form}>
@@ -55,11 +53,6 @@ const s = StyleSheet.create({
     gap: 12,
     flexDirection: 'row',
     alignItems: 'center',
-  },
-  logo: {
-    alignSelf: 'flex-start',
-    padding: 10,
-    backgroundColor: palette.primary,
   },
   brand: {
     flex: 1,

@@ -26,7 +26,7 @@ export default function Dashboard() {
       products.length,
       Package,
       categories.length +
-        (categories.length === 1 ? ' category' : ' categories'),
+      (categories.length === 1 ? ' category' : ' categories'),
       'Products',
     ],
     ['Low stock', low.length, TriangleAlert, '5 units or fewer', 'Inventory'],
