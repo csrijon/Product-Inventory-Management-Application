@@ -12,10 +12,13 @@ server.mjs      mock REST API (no dependencies)
 stock.json      saved data
 ```
 
+> Each app also has its own, more detailed guide. If you get stuck, check [react-web/README.md](react-web/README.md) (website) or [react-native/README.md](react-native/README.md) (mobile app).
+
 ## What you need
 
 - Node.js 22.15.1 and npm
-- For the app: JDK 17 and Android Studio (or Xcode on a Mac)
+- For the app: JDK 17 and Android Studio (or Xcode on a Mac). In Android Studio's SDK Manager install SDK Platform 37, Build Tools 37.0.0, Platform Tools and NDK 28.2.13676358, and set `ANDROID_HOME` to the SDK folder.
+- An Android emulator, or a phone with USB debugging on (`adb devices` should list it)
 
 No database, API key or `.env` file is needed.
 
@@ -132,6 +135,8 @@ Rules worth knowing:
 | Metro crashes with `Promise.withResolvers` | Wrong Node version. Use 22.15.1 (`nvm use` inside `react-native`). |
 | Metro can't find `shared/colors.json` | Clone the whole repo, not one folder. Then `npm start -- --reset-cache`. |
 | Android SDK not found | Set `ANDROID_HOME`, or `sdk.dir` in `react-native/android/local.properties`. |
+
+Still stuck? The [website guide](react-web/README.md) and [mobile app guide](react-native/README.md) have more detail.
 
 ---
 
