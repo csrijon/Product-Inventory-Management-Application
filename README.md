@@ -70,12 +70,29 @@ On the sign-in screen tap **Open demo**. Login is only a UI demo.
 
 ## Screenshots
 
+### Website
+
+<p>
+  <img src="docs/screenshots/web-login.jpg" width="330" alt="Sign in">
+  <img src="docs/screenshots/web-dashboard.jpg" width="330" alt="Dashboard">
+  <img src="docs/screenshots/web-products.jpg" width="330" alt="Products">
+</p>
+
+<p>
+  <img src="docs/screenshots/web-add-product.jpg" width="330" alt="Add product">
+  <img src="docs/screenshots/web-categories.jpg" width="330" alt="Categories">
+  <img src="docs/screenshots/web-inventory.jpg" width="330" alt="Inventory">
+</p>
+
+### Mobile app
+
 <p>
   <img src="docs/screenshots/login.jpg" width="150" alt="Sign in">
   <img src="docs/screenshots/dashboard.jpg" width="150" alt="Dashboard">
   <img src="docs/screenshots/products.jpg" width="150" alt="Products">
   <img src="docs/screenshots/product-details.jpg" width="150" alt="Product details">
 </p>
+
 <p>
   <img src="docs/screenshots/add-product.jpg" width="150" alt="Add product">
   <img src="docs/screenshots/categories.jpg" width="150" alt="Categories">
