@@ -1,0 +1,31 @@
+main>section:has(label),
+main>section:has(> .row) {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  align-items: center;
+}
+
+main>section> :is(h2, p, .row, img, i) {
+  grid-column: 1/-1;
+}
+
+main>section>button:not(.product) {
+  justify-self: start;
+}
+
+main>section:has(> button:not(.product))>h2:first-child {
+  grid-column: 1;
+}
+
+main>section>h2+button:not(.product) {
+  justify-self: end;
+}
+
+@media (max-width: 740px) {
+
+  main>section:has(label),
+  main>section:has(> .row) {
+    grid-template-columns: 1fr;
+  }
+}

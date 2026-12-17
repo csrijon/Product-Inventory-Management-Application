@@ -1,0 +1,86 @@
+:root {
+  --sidebar: clamp(205px, 16.6vw, 260px);
+  --gutter: clamp(16px, 2vw, 40px);
+}
+
+main {
+  margin-left: var(--sidebar);
+  padding: 0 var(--gutter) 46px;
+}
+
+header,
+.tools {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+header {
+  justify-content: space-between;
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  margin: 0 calc(-1 * var(--gutter)) 26px;
+  padding: 0 var(--gutter);
+  height: 60px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.tools button,
+.tools strong {
+  width: 34px;
+  height: 34px;
+  background: var(--surfaceMuted);
+  color: var(--description);
+  border-radius: 50%;
+  padding: 0;
+  position: relative;
+  display: grid;
+  place-items: center;
+}
+
+.tools button {
+  background: var(--surface);
+  border: 1px solid var(--border);
+}
+
+.tools b {
+  position: absolute;
+  right: 5px;
+  top: 4px;
+  border-radius: 50%;
+  background: var(--notification);
+  width: 8px;
+  height: 8px;
+}
+
+.spin {
+  animation: rotate 1s linear infinite;
+}
+
+@keyframes rotate {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.notice {
+  padding: 14px;
+  background: var(--primarySoft);
+  margin-bottom: 18px;
+  border-radius: 6px;
+}
+
+@media (max-width: 850px) {
+  main {
+    margin: 0;
+  }
+
+  .tools {
+    gap: 6px;
+  }
+
+  header {
+    margin-bottom: 18px;
+  }
+}

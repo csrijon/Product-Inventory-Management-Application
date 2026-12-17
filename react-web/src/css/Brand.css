@@ -1,0 +1,44 @@
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+  font-size: clamp(18px, 1.5vw, 23px);
+  line-height: 1.25;
+  letter-spacing: -0.025em;
+  color: var(--onPrimary);
+  font-weight: 700;
+  text-wrap: balance;
+}
+
+.brand i {
+  display: grid;
+  place-items: center;
+  flex: none;
+  background: var(--primary);
+  color: var(--onPrimary);
+  border-radius: 10px;
+  width: 44px;
+  height: 44px;
+}
+
+.brand svg {
+  width: 25px;
+  height: 25px;
+}
+
+aside .brand {
+  min-height: 64px;
+  padding: 10px 16px;
+  font-size: 16px;
+}
+
+aside .brand i {
+  display: none;
+}
+
+@media (max-width: 540px) {
+  aside footer span {
+    display: none;
+  }
+}

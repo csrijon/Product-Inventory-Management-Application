@@ -1,0 +1,79 @@
+{
+    "products": [
+        {
+            "id": "754b885d-ad4c-4a5f-90a4-afd9a178591a",
+            "name": "fgtcb",
+            "description": "",
+            "status": "ACTIVE",
+            "sku": "VDDV",
+            "price": 552112,
+            "quantity": 8555,
+            "image": "https://www.vecteezy.com/free-photos/picture",
+            "categoryId": "93ed2648-9ccf-493c-a68f-240adf9f79f5"
+        },
+        {
+            "id": "2bf9b8e6-8311-42bd-8b26-97f78bbf60ce",
+            "name": "TVS",
+            "description": "",
+            "status": "ACTIVE",
+            "sku": "INDIA",
+            "price": 6000,
+            "quantity": 3000,
+            "image": "https://img.magnific.com/free-photo/closeup-shot-beautiful-butterfly-with-interesting-textures-orange-petaled-flower_181624-7640.jpg?semt=ais_hybrid&w=740&q=80",
+            "categoryId": "93ed2648-9ccf-493c-a68f-240adf9f79f5"
+        },
+        {
+            "id": "6d3482f5-cb50-4d95-9051-c75447be09cc",
+            "name": "srijon",
+            "description": "",
+            "status": "ACTIVE",
+            "sku": "CHOWDHURY",
+            "price": 300,
+            "quantity": 20,
+            "image": "https://img.magnific.com/free-photo/closeup-shot-beautiful-butterfly-with-interesting-textures-orange-petaled-flower_181624-7640.jpg?semt=ais_hybrid&w=740&q=80",
+            "categoryId": "93ed2648-9ccf-493c-a68f-240adf9f79f5"
+        }
+    ],
+    "categories": [
+        {
+            "id": "93ed2648-9ccf-493c-a68f-240adf9f79f5",
+            "name": "cappal",
+            "description": "",
+            "status": "ACTIVE"
+        }
+    ],
+    "history": [
+        {
+            "id": "a368d089-0011-4d58-b429-e409912edb50",
+            "sku": "VDDV",
+            "name": "fgtcb",
+            "delta": 8555,
+            "balance": 8555,
+            "date": "2026-12-17T21:43:23.920Z"
+        },
+        {
+            "id": "1cda4df9-70ce-48f0-8815-36098ac3b2cc",
+            "sku": "INDIA",
+            "name": "TVS",
+            "delta": 3000,
+            "balance": 3000,
+            "date": "2026-12-17T21:42:40.594Z"
+        },
+        {
+            "id": "3f422b2a-b829-432d-80fc-cbeed8648791",
+            "sku": "CHOWDHURY",
+            "name": "srijon",
+            "delta": 20,
+            "balance": 20,
+            "date": "2026-12-17T20:40:36.186Z"
+        },
+        {
+            "id": "ff43a556-dfc0-413e-be71-0dac26914f94",
+            "sku": "SXA",
+            "name": "dsa",
+            "delta": 2000,
+            "balance": 2000,
+            "date": "2026-12-17T20:23:35.056Z"
+        }
+    ]
+}

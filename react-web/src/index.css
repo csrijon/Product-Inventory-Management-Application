@@ -1,0 +1,98 @@
+* {
+  box-sizing: border-box;
+}
+:root {
+  font: 16px/1.5 'Inter Variable', sans-serif;
+  color: var(--text);
+  background: var(--background);
+}
+body {
+  font-size: 0.9375rem;
+}
+body,
+h1,
+h2,
+p {
+  margin: 0;
+}
+h1 {
+  font-size: clamp(25px, 2.15vw, 32px);
+  letter-spacing: -1px;
+}
+h2 {
+  font-size: 19px;
+  letter-spacing: -0.45px;
+}
+p,
+small {
+  color: var(--muted);
+}
+small {
+  display: block;
+  font-size: 13px;
+}
+svg {
+  width: 19px;
+  height: 19px;
+  flex: none;
+}
+button:where(:not(.MuiButtonBase-root)),
+a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+button:where(:not(.MuiButtonBase-root)),
+a,
+input:where(:not(.MuiInputBase-input)),
+select {
+  font: inherit;
+  border-radius: 6px;
+  padding: 11px 16px;
+  min-width: 0;
+  max-width: 100%;
+}
+button:where(:not(.MuiButtonBase-root)),
+a {
+  font-weight: 650;
+  border: none;
+  background: var(--primary);
+  color: var(--onPrimary);
+  cursor: pointer;
+  text-decoration: none;
+  justify-content: center;
+  transition: 0.16s;
+}
+button:hover {
+  filter: brightness(0.93);
+}
+button:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+select,
+input:where(:not(.MuiInputBase-input)) {
+  background: var(--surface);
+  color: inherit;
+  border: 1px solid var(--border);
+}
+select {
+  padding: 8px 13px;
+  font-size: 13px;
+}
+input:where(:not(.MuiInputBase-input)),
+select {
+  font-weight: 500;
+  outline-color: var(--primary);
+}
+img {
+  max-width: 100%;
+}
+@media (max-width: 740px) {
+  h1 {
+    font-size: 24px;
+  }
+  h2 {
+    font-size: 18px;
+  }
+}

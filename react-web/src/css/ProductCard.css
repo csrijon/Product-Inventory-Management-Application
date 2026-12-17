@@ -1,0 +1,70 @@
+.product:hover {
+  background: var(--hover);
+  filter: none;
+}
+
+.product {
+  display: grid;
+  grid-template-columns: 44px minmax(0, 2fr) 1fr 1fr 1fr 20px;
+  background: var(--surface);
+  color: inherit;
+  width: 100%;
+  text-align: left;
+  border-top: 1px solid var(--border);
+  border-radius: 0;
+  padding: 14px 0;
+  gap: 14px;
+  overflow-wrap: anywhere;
+}
+
+.product img {
+  width: 44px;
+  height: 44px;
+  object-fit: cover;
+  border-radius: 9px;
+}
+
+.product small {
+  font-weight: 500;
+}
+
+.product em {
+  font-style: normal;
+  font-size: 13px;
+  background: var(--successSoft);
+  color: var(--success);
+  border-radius: 20px;
+  padding: 5px 10px;
+  justify-self: start;
+}
+
+.product .low {
+  background: var(--warningSoft);
+  color: var(--warning);
+}
+
+@media (max-width: 740px) {
+  .product {
+    grid-template-columns: 40px 1fr auto;
+    gap: 6px 10px;
+    font-size: 13px;
+  }
+
+  .product i,
+  .product img {
+    width: 38px;
+    height: 38px;
+  }
+
+  .product svg:last-child:not(i svg) {
+    display: none;
+  }
+
+  .product span:nth-child(4) {
+    grid-column: 2;
+  }
+
+  .product em {
+    justify-self: end;
+  }
+}

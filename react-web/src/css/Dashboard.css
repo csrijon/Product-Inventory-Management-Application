@@ -1,0 +1,380 @@
+.heading,
+.level {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.welcome {
+  margin-bottom: 22px;
+  flex-wrap: wrap;
+  overflow-wrap: anywhere;
+}
+
+.stats,
+.charts {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.stats button {
+  background: var(--surface);
+  color: var(--text);
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex-direction: column;
+  padding: clamp(14px, 1.5vw, 22px);
+  gap: 3px;
+  text-align: left;
+  container-type: inline-size;
+  overflow-wrap: anywhere;
+}
+
+.stats i {
+  border-radius: 10px;
+  width: 38px;
+  height: 38px;
+  margin-bottom: 6px;
+  background: var(--primarySoft);
+  color: var(--primary);
+}
+
+.stats button:nth-child(2) i {
+  color: var(--teal);
+  background: var(--tealSoft);
+}
+
+.stats button:last-child i {
+  color: var(--amber);
+  background: var(--warningSoft);
+}
+
+.stats .metricLabel {
+  color: var(--muted);
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.stats strong {
+  font-variant-numeric: tabular-nums;
+  max-width: 100%;
+  line-height: 32px;
+  font-size: clamp(
+    14px,
+    min(clamp(20px, 1.85vw, 28px), calc(154cqi / var(--digits))),
+    28px
+  );
+  letter-spacing: -0.7px;
+}
+
+.stats small {
+  margin-top: auto;
+  font-weight: 450;
+}
+
+.charts {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.charts section,
+.recent {
+  padding: clamp(16px, 1.6vw, 24px);
+}
+
+.stats button,
+.charts section,
+.recent {
+  border-radius: 15px;
+  border: 1px solid var(--border);
+  box-shadow: 0 2px 4px var(--shadowLight), 0 6px 18px var(--shadowBase);
+  transition: box-shadow 180ms ease, border-color 180ms ease,
+    transform 180ms ease;
+}
+
+.stats button:nth-child(3) i {
+  color: var(--violet);
+  background: var(--violetSoft);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .stats button:hover {
+    transform: translateY(-3px);
+    border-color: var(--focusBorder);
+    box-shadow: 0 4px 8px var(--shadowBase), 0 13px 26px var(--shadowHover);
+    filter: none;
+  }
+
+  .charts section:hover,
+  .recent:hover {
+    box-shadow: 0 3px 6px var(--shadowBase), 0 10px 24px var(--shadowHover);
+  }
+}
+
+.stats button:focus-visible,
+.recent .product:focus-visible {
+  outline: 3px solid var(--primary);
+  outline-offset: 2px;
+}
+
+.stats button:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 5px var(--shadowHover);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .stats button,
+  .charts section,
+  .recent {
+    transition: none;
+  }
+
+  .stats button:hover {
+    transform: none;
+  }
+}
+
+.charts h2,
+.recent h2 {
+  color: var(--heading);
+}
+
+.charts p {
+  font-size: 13px;
+  margin-top: 5px;
+}
+
+.plot {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 4px 10px;
+  margin-top: 20px;
+  color: var(--muted);
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+}
+.plot svg {
+  width: 100%;
+  height: clamp(175px, 16vw, 242px);
+}
+.scale,
+.dates {
+  display: flex;
+  justify-content: space-between;
+}
+.scale {
+  flex-direction: column;
+  text-align: right;
+  padding: 6px 0;
+}
+.dates {
+  grid-column: 2;
+}
+.trend .heading {
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.trend select {
+  padding: 7px 9px;
+}
+.welcome .MuiButton-root {
+  gap: 6px;
+}
+.trend select {
+  background: var(--background);
+  color: var(--heading);
+}
+
+.ring {
+  width: clamp(150px, 13vw, 196px);
+  aspect-ratio: 1;
+  margin: 20px auto;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+}
+
+.ring div {
+  background: var(--surface);
+  border-radius: 50%;
+  width: 74%;
+  height: 74%;
+  display: grid;
+  place-content: center;
+  text-align: center;
+  color: var(--heading);
+}
+
+.ring strong {
+  font-size: clamp(21px, 1.8vw, 28px);
+}
+
+.ring small {
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+.level {
+  justify-content: start;
+  color: var(--muted);
+  margin-top: 9px;
+  font-size: 13px;
+}
+
+.level b {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  flex: none;
+}
+
+.level span {
+  margin-left: auto;
+}
+
+.recent {
+  background: var(--surface);
+}
+
+.recent .heading {
+  margin-bottom: 16px;
+}
+
+.link {
+  background: none;
+  color: var(--heading);
+  padding: 6px;
+}
+
+.recent .product {
+  border: 0;
+  border-top: 1px solid var(--border);
+  padding: 14px 0;
+  border-radius: 0;
+}
+
+@media (max-width: 1100px) {
+  .stats,
+  .charts {
+    gap: 12px;
+  }
+
+  .trend .heading {
+    flex-wrap: wrap;
+  }
+
+  .stats .metricLabel {
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 740px) {
+  .charts {
+    grid-template-columns: 1fr;
+  }
+
+  .stats {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .welcome h1 {
+    font-size: 22px;
+  }
+
+  .stats i {
+    margin-bottom: 10px;
+  }
+
+  .stats small {
+    margin-top: 8px;
+  }
+
+  .recent .product {
+    padding: 9px;
+  }
+}
+
+@media (max-width: 1000px) {
+  .stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .stats button {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 4px;
+  }
+  .stats i {
+    grid-area: 1/2;
+    margin: 0;
+    width: 32px;
+    height: 32px;
+  }
+  .stats strong,
+  .stats small {
+    grid-column: 1/-1;
+  }
+}
+@media (max-width: 540px) {
+  .welcome {
+    margin-bottom: 14px;
+  }
+  .welcome h1 {
+    font-size: 19px;
+    letter-spacing: -0.55px;
+  }
+  .welcome .MuiButton-root {
+    min-height: 40px;
+    font-size: 13px;
+    padding: 6px 10px;
+  }
+  .stats button {
+    padding: 12px;
+    gap: 2px;
+  }
+  .stats i {
+    width: 24px;
+    height: 24px;
+  }
+  .stats i svg {
+    width: 16px;
+    height: 16px;
+  }
+  .stats small {
+    font-size: 12px;
+    margin: 0;
+  }
+  .charts h2,
+  .recent h2 {
+    font-size: 17px;
+  }
+  .trend select,
+  .plot {
+    font-size: 11px;
+  }
+  .recent .product {
+    padding: 12px 0;
+  }
+}
+@media (max-width: 380px) {
+  .stats i {
+    display: none;
+  }
+  .stats .metricLabel {
+    grid-column: 1/-1;
+  }
+  .stats small {
+    font-size: 11px;
+  }
+  .welcome h1 {
+    font-size: 18px;
+  }
+  .welcome .MuiButton-root {
+    font-size: 12px;
+    padding: 5px 8px;
+  }
+}

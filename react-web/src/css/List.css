@@ -1,0 +1,25 @@
+table {
+  width: 100%;
+  table-layout: fixed;
+  border-spacing: 0 10px;
+}
+
+td {
+  padding: 0;
+}
+
+td>.product {
+  padding: 15px;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+}
+
+td section {
+  display: grid;
+  gap: 8px;
+}
+
+main>p {
+  padding: 30px;
+  text-align: center;
+}
